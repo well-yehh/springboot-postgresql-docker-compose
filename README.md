@@ -39,7 +39,7 @@ docker compose ps
 docker compose logs -f
 
 # Stop services
-docker compose down
+docker compose stop
 
 # Stop services and remove containers
 docker compose down
@@ -73,8 +73,8 @@ This means removing or recreating a container does not necessarily mean losing d
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
-cd YOUR_PROJECT_FOLDER
+git clone https://github.com/well-yehh/springboot-postgresql-docker-compose.git
+cd springboot-postgresql-docker-compose
 ```
 
 Start the application:
